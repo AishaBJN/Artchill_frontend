@@ -1,10 +1,8 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+body{
+  font-size: 40px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  background-color: #222222;
 }
-
 .logo {
   height: 6em;
   padding: 1.5em;
@@ -39,4 +37,25 @@
 
 .read-the-docs {
   color: #888;
+}
+
+
+.canvas {
+  border: 2px solid #aaa;
+  margin-right: 30cm;
+  background-color: white;
+  display: flex;
+  margin-left: 50px;
+  margin-top: 80px;
+
+}
+
+.header {
+  width: 100%; 
+  background-color: #888;
+  color: white;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  text-align: left;
 }
