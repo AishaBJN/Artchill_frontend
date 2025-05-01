@@ -50,6 +50,41 @@ body{
 
 }
 
+/*ref https://stackoverflow.com/questions/63199946/how-do-i-change-the-swatchs-background-color-in-chromepicker-from-react-color*/
+.color .chrome-picker {
+  background-color: gray !important ;
+ ;
+
+}
+
+.color .chrome-picker label {
+  color: white  !important; 
+  font-family: inherit; 
+  border: 1px solid ;
+  border-radius: 4px;  
+  padding: 3px;
+}
+
+
+.color .chrome-picker input {
+  background-color: #444 !important;
+  color: white !important;
+  border: none !important;
+  padding: 4px !important;
+  border-radius: 4px !important;
+}
+
+
+.color{
+  margin-top: 100px;
+  margin-left: 60px;
+  display: flex;
+  display: inline-block;
+
+}
+
+
+
 .header {
   width: 100%; 
   background-color: #888;
@@ -59,3 +94,4 @@ body{
   top: 0;
   text-align: left;
 }
+

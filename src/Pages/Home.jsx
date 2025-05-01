@@ -5,7 +5,8 @@ import Canvas from '../component/canvas'
 function Home() {
   return (
     <div>
-        <Canvas />
+
+      <Canvas />
 
     </div>
   )

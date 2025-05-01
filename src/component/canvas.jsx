@@ -1,15 +1,17 @@
 import { useRef, useEffect, useState } from 'react'
 import React from 'react'
+import { ChromePicker } from 'react-color'
+
 
 function Canvas() {
 
     //ref https://www.turing.com/kb/canvas-components-in-react
     const canvasRef = useRef(null)
 
-    //ref 
-    // https://www.youtube.com/watch?v=5tgdFtcy1bk
+    //ref https://www.youtube.com/watch?v=5tgdFtcy1bk
     const contextRef = useRef(null)
     const [isPressed, setIsPressed] = useState(false)
+    const [color, setColor] = useState('#000')
 
     function beginDraw(event){
         contextRef.current.beginPath()
@@ -35,7 +37,10 @@ function Canvas() {
     //ref https://www.turing.com/kb/canvas-components-in-react
     useEffect(() => {
         const canvas = canvasRef.current;
-        
+
+        if(contextRef.current){
+            contextRef.current.strokeStyle = color
+        }
 
         if (!canvas) return;
 
@@ -43,9 +48,10 @@ function Canvas() {
         ctx.fillStyle = 'white'
         ctx.fillRect(0, 0, 50, 50 )
         ctx.lineCap = 'round'
-        ctx.strokeStyle = 'black'
         contextRef.current = ctx 
-    },[])
+
+    },[color])
+
 
 
 
@@ -53,7 +59,13 @@ function Canvas() {
 
 
     return (
-    <div >  
+        
+    <div > 
+        {/* ref https://www.youtube.com/watch?v=yOjJy0L7Rt8 */}
+      <div className="color">
+        <ChromePicker color={color} onChange={(event)=> setColor(event.hex)} />
+      </div>
+
       <canvas 
       ref={canvasRef} 
       className='canvas' 
@@ -63,6 +75,8 @@ function Canvas() {
       onMouseMove={updateDraw}
       onMouseUp={endDraw}
       > </canvas>
+
+
     </div>
 
 
