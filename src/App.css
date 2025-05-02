@@ -53,9 +53,9 @@ body{
 /*ref https://stackoverflow.com/questions/63199946/how-do-i-change-the-swatchs-background-color-in-chromepicker-from-react-color*/
 .color .chrome-picker {
   background-color: gray !important ;
- ;
 
 }
+
 
 .color .chrome-picker label {
   color: white  !important; 
@@ -80,8 +80,10 @@ body{
   margin-left: 60px;
   display: flex;
   display: inline-block;
-
+  transform: scale(0.75); /* or 0.5 to make it smaller */
 }
+
+
 
 
 
@@ -93,5 +95,63 @@ body{
   position: sticky;
   top: 0;
   text-align: left;
+}
+
+.brush{
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 2px solid gainsboro;
+  cursor: pointer;
+  background-color: white;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+
+}
+
+.pen{
+
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 2px solid gainsboro;
+  cursor: pointer;
+  background-color: white;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+
+}
+
+.eraser{
+
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 2px solid gainsboro;
+  cursor: pointer;
+  background-color: white;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+
+}
+
+.brush img{
+  width: 30px;
+  height: 30px;
+}
+
+.pen img{
+  width: 30px;
+  height: 30px;
+
+}
+
+.eraser img{
+  width: 30px;
+  height: 30px;
+
 }
 
