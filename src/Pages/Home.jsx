@@ -1,5 +1,6 @@
 import React from 'react'
 import Canvas from '../component/canvas'
+import YoutubMusic from '../component/youtubMusic'
 
 
 function Home() {
@@ -7,6 +8,8 @@ function Home() {
     <div>
 
       <Canvas />
+      <YoutubMusic />
+      
 
     </div>
   )

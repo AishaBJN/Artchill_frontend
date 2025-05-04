@@ -141,8 +141,8 @@ function Canvas() {
       <canvas 
       ref={canvasRef} 
       className='canvas' 
-      height={700} 
-      width={600}
+      height={900} 
+      width={800}
       onMouseDown={beginDraw}
       onMouseMove={updateDraw}
       onMouseUp={endDraw}
