@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, {  useState } from 'react';
 import axios from 'axios';
 
 const YOUTUBE_API_KEY = 'AIzaSyA2EoNSwSOmroH7Gm5nddrftcIR-Vic5B4'
@@ -30,7 +30,7 @@ function YoutubMusic() {
                 
             }
         })
-
+        //ref https://www.youtube.com/watch?v=EAyo3_zJj5c
         setVideos(response.data.items)
     
     }
@@ -53,6 +53,7 @@ function YoutubMusic() {
 
                 <div className='searchResult'>
                     <h3>Search Results:</h3>
+                    {/*https://www.youtube.com/watch?v=EAyo3_zJj5c*/}
                     {videos.map((video) => (
                         <div className='videos' key={video.id.videoId} onClick={() => setIndex(video.id.videoId)}> 
                             <img className='videosImg' src={video.snippet.thumbnails.medium.url} alt={video.snippet.title}></img>
@@ -63,6 +64,7 @@ function YoutubMusic() {
             </div>
 
             <div className="player-section">
+                {/*https://www.youtube.com/watch?v=EAyo3_zJj5c*/}
                 {index && (
                     <div className='iframeContainer'>
                         <iframe 

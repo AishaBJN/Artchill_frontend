@@ -148,7 +148,9 @@ function Canvas() {
       onMouseUp={endDraw}
       > </canvas>
 
-
+      <p className='title' >Drawing Title</p>
+      <input className='inputTitle'></input>
+      <button className='titleSaveBtn'>Save</button>
     </div>
 
 

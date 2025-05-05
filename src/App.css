@@ -169,7 +169,7 @@ body{
   color: white;
   margin-right: -10cm;
   position: relative;
-  margin-block-start: -30cm;
+  margin-block-start: 2cm;
 
 
 }
@@ -238,6 +238,7 @@ body{
   padding: 15px;
   max-height: 600px;
   overflow-y: auto; /*deepseek*/
+  cursor: pointer;
 
 }
 
@@ -310,9 +311,148 @@ body{
     grid-template-columns: 1fr;
   }
   
-  .player-section {
-    grid-column: 1;
-    grid-row: auto;
-    position: static;
-  }
 }
+
+
+.trackContainer {
+  max-width: 500px;
+  margin-left: 40cm;
+  padding: 20px;
+  background-color: rgb(100, 98, 98);
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  margin-block-start:2cm;
+
+
+}
+
+.inputFile {
+  display: inline-block;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.trackContainer > div {
+  margin-bottom: 20px;
+}
+
+.trackContainer ul {
+  max-height: 300px;
+  overflow-y: auto; 
+  border-radius: 5px;
+  padding: 0;
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.trackContainer li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s;
+  
+}
+
+.trackContainer li:hover {
+  background-color: gray;
+}
+
+.trackContainer button {
+  padding: 8px 15px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.trackContainer button:hover {
+  background-color: red;
+}
+
+.audio-controls {
+  background-color: gray;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.audio-controls > div {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.audio-controls audio {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.audio-controls p {
+  margin-top: 15px;
+  font-weight: bold;
+  color: white;
+}
+
+
+
+
+
+.btnsContainer{
+  padding: 20px;
+  border: none;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-left: 30cm; 
+  margin-block-start: -30cm;
+
+}
+
+.chooseYoutube {
+  background-color: #FF0000;
+  color: white;
+  margin: 20px;
+
+}
+
+.chooseYoutube:hover {
+  background-color: #e60000;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(255, 0, 0, 0.2);
+}
+
+.chooseMp3 {
+  background-color: #4CAF50;
+  color: white;
+  
+}
+
+.chooseMp3:hover {
+  background-color: #3e8e41;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(76, 175, 80, 0.2);
+}
+
+.title{
+  font-size: 20px;
+}
+
+.titleSaveBtn{
+  font-size: 20px;
+}
+
+
+
+
