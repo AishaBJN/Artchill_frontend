@@ -6,6 +6,7 @@ import Notes from '../component/Notes'
 
 function Home() {
   const [playerChoise, setPlayerChoise] = useState(null)
+  const [notes, setNotes] = useState([])
 
   function handleYoutube(){
     setPlayerChoise(<YoutubMusic />)
