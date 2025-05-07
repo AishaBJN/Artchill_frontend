@@ -4,7 +4,7 @@ import axios from 'axios';
 
 function DrawingDetails() {
   const { draw_id } = useParams();
-  const navigate = useNavigate(); // ✅ ADD THIS LINE
+  const navigate = useNavigate(); 
   const [drawing, setDrawing] = useState(null);
   const [error, setError] = useState('');
   const [isLoading, setIsLoading] = useState(true);
@@ -42,7 +42,7 @@ function DrawingDetails() {
   return (
     <div className='drawingIdContainer'>
       <h1 className='drawingIdTitle'>{drawing.title}</h1>
-      <p className='createdAt'><strong>Created at:</strong> {new Date(drawing.create_at).toLocaleString()}</p>
+      <p className='createdAt'><strong>Created at:</strong>{new Date(drawing.create_at).toLocaleString()}</p>
       <img 
         src={drawing.image_data} 
         alt={drawing.title} 

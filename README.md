@@ -1,12 +1,32 @@
-# React + Vite
+# Artchill
+## Descriptions
+Artchill it's a website to draw on a canvas using brush and pen with a color pallet and eraser.
+you can also type some notes for your drawing, and the best part you can listening to your favorite music via youtube or you can uploading your own music !
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Tech stack
+- axios 
+- react-router
+- npm 
+- jsx
+- react-color
+## Repo Link
+[backend repo](https://git.generalassemb.ly/aishabajandouh/Artchill_backend)
 
-Currently, two official plugins are available:
+## Installation Instructions
+in your powershell or CLI 
+1. `git clone my_repo_link `
+2. `cd Artchill_backend`
+3. `code .`
+4. in vs code termenal: `npm run dev`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Website 
+![homepage](img/HomePage.png)
+![drawingspage](img/drawinglist.png)
+![drawingdetail](img/drawingdetail.png)
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## IceBox Features
+- Better UI design
+- Better youtube searching 
+- more tools for drawing 
+- login/signup pages 
+- saving track user and delete it 
