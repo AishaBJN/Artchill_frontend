@@ -2,6 +2,9 @@ import { useRef, useEffect, useState } from 'react';
 import React from 'react';
 import { ChromePicker } from 'react-color';
 import axios from 'axios';
+//ref https://www.youtube.com/watch?v=5tgdFtcy1bk
+//https://www.youtube.com/watch?v=yOjJy0L7Rt8
+//https://www.youtube.com/watch?v=VHIEhgLS7uE
 
 function Canvas() {
     // Refs
