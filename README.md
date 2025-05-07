@@ -1,7 +1,7 @@
 # Artchill
 ## Descriptions
 Artchill it's a website to draw on a canvas using brush and pen with a color pallet and eraser.
-you can also type some notes for your drawing, and the best part you can listening to your favorite music via youtube or you can uploading your own music !
+you can also type some notes for your drawing, and the best part you can listen to your favorite music via youtube or you can upload your own music !
 
 ## Tech stack
 - axios 
@@ -23,6 +23,7 @@ in your powershell or CLI
 ![homepage](img/HomePage.png)
 ![drawingspage](img/drawinglist.png)
 ![drawingdetail](img/drawingdetail.png)
+![notes](img/notelist.png)
 
 ## IceBox Features
 - Better UI design

@@ -2,6 +2,8 @@ body{
   font-size: 40px;
   font-family:Georgia, 'Times New Roman', Times, serif;
   background-color: #222222;
+  margin: 0;
+
 }
 .logo {
   height: 6em;
@@ -867,4 +869,25 @@ body{
   justify-content: space-between;
   align-items: center;
   transition: all 0.3s ease;
+}
+.welcome-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  transform: translate(60%, 0%);
+
+  
+ 
+}
+
+.welcome h1 {
+  margin: 0;
+  font-size: 100px;
+}
+
+.welcome h3 {
+  margin: 0;
+  color: #666;
 }

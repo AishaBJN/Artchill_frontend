@@ -67,6 +67,7 @@ function Canvas() {
         setPen(true);
         setBrush(false);
         setEraser(false);
+        contextRef.current.globalCompositeOperation = 'source-over';
     };
 
     const handleErase = () => {

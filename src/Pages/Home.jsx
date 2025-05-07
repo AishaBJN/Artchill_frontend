@@ -1,12 +1,11 @@
 import React, { useState } from 'react'
 import Canvas from '../component/canvas'
 import YoutubMusic from '../component/youtubMusic'
-import TrackPlayer from '../component/trackPlayer'
 import Notes from '../component/Notes'
+import TrackPlayer from '../component/TrackPlayer'
 
 function Home() {
   const [playerChoise, setPlayerChoise] = useState(null)
-  const [notes, setNotes] = useState([])
 
   function handleYoutube(){
     setPlayerChoise(<YoutubMusic />)
