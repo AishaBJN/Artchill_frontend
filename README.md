@@ -10,7 +10,7 @@ you can also type some notes for your drawing, and the best part you can listen 
 - jsx
 - react-color
 ## Repo Link
-[backend repo](https://git.generalassemb.ly/aishabajandouh/Artchill_backend)
+[backend repo](https://github.com/AishaBJN/Artchill_backend)
 
 ## Installation Instructions
 in your powershell or CLI 
